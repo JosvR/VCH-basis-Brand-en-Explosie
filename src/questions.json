@@ -1,0 +1,327 @@
+[
+  {
+    "n": 1,
+    "title": "De branddriehoek",
+    "stem": "Welke drie onderdelen vormen samen de branddriehoek?",
+    "options": [
+      "Brandbare stof, zuurstof en hoge druk",
+      "Brandbare stof, zuurstof en voldoende warmte",
+      "Brandbare stof, stikstof en voldoende warmte",
+      "Koolstofdioxide, zuurstof en voldoende warmte"
+    ],
+    "key": "B",
+    "multi": false,
+    "explain": "Vuur heeft een brandbare stof, zuurstof en voldoende warmte nodig. Een vonk kan genoeg warmte leveren om het mengsel te ontsteken. Daarna kan het vuur zelf voldoende warmte afgeven om te blijven branden.",
+    "image": "./images/vraag-1-1.webp",
+    "images": [
+      "./images/vraag-1-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Driehoek met drie vraagtekens rond een vlam"
+    ],
+    "slide": 48,
+    "trainer": "Welk deel van de branddriehoek neem je weg door te koelen?",
+    "attention": "Een vonk kan de eerste warmte leveren. Daarna geeft het vuur zelf warmte af."
+  },
+  {
+    "n": 2,
+    "title": "Blusmiddelen bij benzinebrand",
+    "stem": "In een tankput staat lekkende benzine in brand. Welk blusmiddel gebruik je niet bij een benzinebrand (klasse B)?",
+    "options": [
+      "Schuim",
+      "Bluspoeder",
+      "Water",
+      "Koolstofdioxide (CO₂)"
+    ],
+    "key": "C",
+    "multi": false,
+    "explain": "Benzine drijft op water. Een volle waterstraal kan de brandende benzine verspreiden. Laat een brand in een tankput over aan professionele hulpverleners.",
+    "image": "./images/vraag-2-1.webp",
+    "images": [
+      "./images/vraag-2-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Brand bij een benzinetank"
+    ],
+    "slide": 49,
+    "trainer": "Wat doe je als je een brand in de tankput ziet?",
+    "attention": "Houd afstand, sla alarm en volg de noodprocedure van de terminal."
+  },
+  {
+    "n": 3,
+    "title": "Gaslek in brand",
+    "stem": "Een gaslek staat in brand. Er is al alarm geslagen. Je bent opgeleid en bevoegd om veilig in te grijpen. Hoe stop je deze gasbrand (klasse C)?",
+    "options": [
+      "Blussen met water",
+      "De gastoevoer afsluiten",
+      "Blussen met schuim",
+      "De zuurstof wegnemen met een blusdeken"
+    ],
+    "key": "B",
+    "multi": false,
+    "explain": "Sluit de gastoevoer alleen af als dat veilig kan en je daartoe bevoegd bent. Zonder gas dooft de vlam. Blus je de vlam terwijl er nog gas ontsnapt? Dan kan een explosief gasmengsel ontstaan.",
+    "image": "./images/vraag-3-1.webp",
+    "images": [
+      "./images/vraag-3-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Brandende gasleiding naast een graafmachine"
+    ],
+    "slide": 50,
+    "trainer": "Waarom is een gedoofde vlam bij een gaslek nog geen veilige situatie?",
+    "attention": "De vraag gaat over een bevoegde medewerker. Ga niet zelf naar een afsluiter als dat gevaarlijk is."
+  },
+  {
+    "n": 4,
+    "title": "Brandklassen",
+    "stem": "Welke brandklasse en welk blusmiddel horen bij brandend magnesium?",
+    "options": [
+      "Klasse A — blussen met water uit een brandslanghaspel met een sproeistraal.",
+      "Klasse B — blussen met speciaal blusschuim voor brandbare vloeistoffen.",
+      "Klasse C — blussen met een poederblusser met universeel ABC-bluspoeder.",
+      "Klasse D — blussen met speciaal metaalbrandpoeder dat geschikt is voor magnesium."
+    ],
+    "key": "D",
+    "multi": false,
+    "explain": "Magnesium is een metaal. Gebruik alleen metaalbrandpoeder dat geschikt is voor magnesium. Water, schuim en CO₂ kunnen de brand verergeren of een explosie veroorzaken.",
+    "image": "./images/vraag-4-1.webp",
+    "images": [
+      "./images/vraag-4-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Magnesium brandt met fel wit licht"
+    ],
+    "slide": 51,
+    "trainer": "Hoe controleer je of het bluspoeder geschikt is voor magnesium?",
+    "attention": "Op het etiket moet staan dat het poeder geschikt is voor het metaal dat brandt."
+  },
+  {
+    "n": 5,
+    "title": "LEL",
+    "stem": "Waar staat LEL voor en wat is de betekenis ervan?",
+    "options": [
+      "Low Energy Level — de minimale energie die nodig is voor een vonk",
+      "Lower Explosive Limit — de onderste grens waarbij een mengsel kan exploderen",
+      "Lowest Explosion Level — het laagste punt waarop een explosie plaatsvond",
+      "Liquid Explosion Limit — de grens voor vloeistofexplosies"
+    ],
+    "key": "B",
+    "multi": false,
+    "explain": "LEL staat voor Lower Explosive Limit, de onderste explosiegrens. Onder die grens zit er te weinig brandbaar gas of damp in de lucht om het mengsel te laten ontbranden.",
+    "image": "./images/vraag-5-1.webp",
+    "images": [
+      "./images/vraag-5-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Medewerker met een gasmeter"
+    ],
+    "slide": 52,
+    "safetyNote": "Een meting onder 10% van de LEL garandeert op zichzelf geen veilige toegang.",
+    "trainer": "Wat betekent een meting van 10% LEL?",
+    "attention": "Dit is een tiende van de onderste explosiegrens. Controleer ook zuurstof, giftige stoffen en de werkvergunning."
+  },
+  {
+    "n": 6,
+    "title": "ATEX-zone",
+    "stem": "Een gebied is ingedeeld als ATEX-zone 0. Wat betekent dat?",
+    "options": [
+      "Bij normaal gebruik is er af en toe een explosief mengsel van lucht en brandbaar gas, damp of nevel.",
+      "Bij normaal gebruik is er zelden en dan maar kort een explosief mengsel van lucht en gas, damp of nevel.",
+      "Er is voortdurend, langdurig of vaak een explosief mengsel van lucht en brandbaar gas, damp of nevel.",
+      "Er is voortdurend, langdurig of vaak een explosieve wolk van brandbare stofdeeltjes in de lucht."
+    ],
+    "key": "C",
+    "multi": false,
+    "explain": "Bij gas, damp of nevel gaat het om hoe vaak en hoe lang het explosieve mengsel aanwezig is. A hoort bij zone 1 en B bij zone 2. D gaat over een brandbare stofwolk en hoort bij zone 20.",
+    "image": "./images/vraag-6-1.webp",
+    "images": [
+      "./images/vraag-6-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Ex-bord bij een tank"
+    ],
+    "slide": 53,
+    "trainer": "Wat is het verschil tussen zone 0 en zone 20?",
+    "attention": "In zone 0 gaat het om gas, damp of nevel. In zone 20 gaat het om brandbare stofdeeltjes in de lucht."
+  },
+  {
+    "n": 7,
+    "title": "Veiligheidsmaatregelen ATEX",
+    "stem": "Je gaat werken in een ATEX-zone. Hoe bepaal je welke veiligheidsmaatregelen nodig zijn?",
+    "options": [
+      "Ik kijk welke maatregelen bij de vorige klus in deze zone golden en neem die over voor mijn werk.",
+      "Ik controleer de zone, de werkvergunning en de middelen die voor deze taak zijn voorgeschreven.",
+      "Ik meet de hoeveelheid brandbaar gas en kies op basis van die meting welke maatregelen ik neem.",
+      "Ik kijk welke middelen mijn collega’s in deze zone gebruiken en kies dezelfde voor mijn werk."
+    ],
+    "key": "B",
+    "multi": false,
+    "explain": "De maatregelen hangen af van de zone en je taak. Een gasmeting alleen is niet genoeg. Ook binnen dezelfde zone kan een andere klus om andere maatregelen vragen.",
+    "image": "./images/vraag-7-1.webp",
+    "images": [
+      "./images/vraag-7-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Monteur in een ATEX-zone"
+    ],
+    "slide": 54,
+    "trainer": "Waar vind je de maatregelen die voor jouw taak gelden?",
+    "attention": "Controleer de zone, de werkvergunning en de werkinstructie voordat je begint."
+  },
+  {
+    "n": 8,
+    "title": "Stappen bij een tankbrand",
+    "stem": "Op de terminal staat een opslagtank in brand. Je hebt geen taak bij het blussen. In welke volgorde handel je volgens de noodprocedure?",
+    "options": [
+      "Ik ga naar een veilige plek, sla alarm en waarschuw anderen. Ik volg de veilige vluchtroute en meld me op de verzamelplaats.",
+      "Ik ga naar een veilige plek, waarschuw anderen en volg de vluchtroute. Op de verzamelplaats meld ik me en bel ik het alarmnummer.",
+      "Ik ga naar een veilige plek, sla alarm en waarschuw anderen. Ik blijf daar om de brandweer op te vangen en de weg te wijzen.",
+      "Ik ga naar een veilige plek, sla alarm en waarschuw anderen. Ik zoek eerst mijn collega’s en ga dan met hen naar de verzamelplaats."
+    ],
+    "key": "A",
+    "multi": false,
+    "explain": "Sla direct alarm zodra je veilig bent. Waarschuw anderen zonder zelf gevaar te lopen. Blus de tankbrand niet zelf. Meld op de verzamelplaats wie je mist.",
+    "image": "./images/vraag-8-1.webp",
+    "images": [
+      "./images/vraag-8-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Tankbrand op de terminal"
+    ],
+    "slide": 55,
+    "trainer": "Welk alarmnummer en welke verzamelplaats gelden op jullie terminal?",
+    "attention": "Meld de locatie, wat er is gebeurd en wat je al weet over slachtoffers. Ga niet zelf op onderzoek uit."
+  },
+  {
+    "n": 9,
+    "title": "ATEX en gereedschappen",
+    "stem": "Je controleert een elektrische boormachine op schade. Wat controleer je nog voordat je de machine in deze ATEX-zone gebruikt?",
+    "options": [
+      "Je controleert of het elektrische gereedschap een geldige keuringssticker heeft. Daarmee mag je het in elke ATEX-zone gebruiken.",
+      "Je controleert of het elektrische gereedschap een CE-teken heeft. Dat is voldoende voor gebruik in een ATEX-zone.",
+      "Je controleert of de Ex-markering past bij de zone, de aanwezige stoffen en de omstandigheden.",
+      "Je kiest voor pneumatisch gereedschap. Dat kan altijd gebruikt worden in een Ex-omgeving."
+    ],
+    "key": "C",
+    "multi": false,
+    "explain": "Het Ex-teken alleen is niet genoeg. De machine moet ook geschikt zijn voor de zone, de stoffen en de omstandigheden. Kun je dit niet vaststellen? Gebruik de machine dan niet en vraag de verantwoordelijke om controle.",
+    "image": "./images/vraag-9-1.webp",
+    "images": [
+      "./images/vraag-9-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Accuboormachine"
+    ],
+    "slide": 56,
+    "trainer": "Waar vind je de volledige Ex-markering van jullie apparatuur?",
+    "attention": "Een CE-teken of een geldige keuringssticker is op zichzelf onvoldoende."
+  },
+  {
+    "n": 10,
+    "title": "Evacuatie en kiezen verzamelplaats",
+    "stem": "De terminal wordt ontruimd vanwege een gaswolk. Je staat op het kruispunt in het midden. De bhv meldt dat route B is afgesloten. Welke verzamelplaats kies je?",
+    "options": [
+      "Naar verzamelplaats A",
+      "Naar verzamelplaats B",
+      "Naar verzamelplaats C",
+      "Naar verzamelplaats B of C"
+    ],
+    "key": "C",
+    "multi": false,
+    "explain": "De route naar A loopt door de gaswolk. De bhv heeft route B afgesloten. Volg de veilige route naar C en meld je daar. Volg de aanwijzingen van de bhv.",
+    "image": "./images/vraag-10-1.webp",
+    "images": [
+      "./images/vraag-10-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Vanaf het kruispunt loopt route A naar rechts door de gaswolk, B naar beneden en C naar links buiten de wolk."
+    ],
+    "slide": 57,
+    "trainer": "Waarom is route B geen optie, ook al ligt die op de afbeelding buiten de wolk?",
+    "attention": "Volg de actuele aanwijzingen van de bhv. Ga pas terug als je toestemming krijgt."
+  },
+  {
+    "n": 11,
+    "title": "Taken van de BHV'er",
+    "stem": "Welke taken behoren volgens de Arbowet tot de bedrijfshulpverlening? Meerdere antwoorden zijn goed. Kies alle juiste antwoorden.",
+    "options": [
+      "Eerste hulp verlenen bij een ongeval",
+      "Het bedrijfsnoodplan opstellen",
+      "Een ontruiming organiseren en begeleiden",
+      "Nazorg bieden en vastleggen wat er is gebeurd"
+    ],
+    "key": "A,C",
+    "multi": true,
+    "explain": "De bhv verleent eerste hulp, helpt een brand beperken en bestrijden, alarmeert en helpt ontruimen. Nazorg en rapportage kunnen lokaal extra taken zijn.",
+    "image": "./images/vraag-11-1.webp",
+    "images": [
+      "./images/vraag-11-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Een bhv’er verleent eerste hulp"
+    ],
+    "slide": 58,
+    "trainer": "Welke extra taken hebben de bhv’ers op jullie locatie?",
+    "attention": "Maak onderscheid tussen de wettelijke kerntaken en aanvullende bedrijfsafspraken."
+  },
+  {
+    "n": 12,
+    "title": "Vlampunt",
+    "stem": "Methanol heeft een vlampunt van 11 °C. De methanol is 20 °C. Welke uitspraak is juist?",
+    "options": [
+      "Methanol is niet gevaarlijk want het is geen gas",
+      "De temperatuur is hoger dan het vlampunt, dus methanol geeft brandbare damp af waardoor er explosiegevaar is.",
+      "Het explosiegevaar is kleiner omdat het warmer is dan het vlampunt",
+      "Methanol is alleen gevaarlijk als het vlampunt boven de omgevingstemperatuur ligt"
+    ],
+    "key": "B",
+    "multi": false,
+    "explain": "De methanol is warmer dan het vlampunt van 11 °C. Er kan genoeg damp vrijkomen om met lucht een ontvlambaar mengsel te vormen.",
+    "image": "./images/vraag-12-1.webp",
+    "images": [
+      "./images/vraag-12-1.webp"
+    ],
+    "captions": [
+      ""
+    ],
+    "imageDescriptions": [
+      "Tankcontainer met UN-nummer 1230"
+    ],
+    "slide": 59,
+    "trainer": "Wat is het verschil tussen het vlampunt en de temperatuur waarbij een stof vanzelf ontbrandt?",
+    "attention": "Boven het vlampunt kan voldoende damp ontstaan. Voor ontsteking is dan nog een ontstekingsbron nodig."
+  }
+]
